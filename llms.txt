@@ -1,0 +1,29 @@
+# נגריית שליטו / Shalito Carpentry
+
+> Shalito Carpentry (נגריית שליטו, Столярная мастерская Шалито) is a family carpentry workshop in Ashdod, Israel, building made-to-measure furniture for homes: kitchens, wall closets, walk-in closets, sideboards, bathroom vanities and offices. The site is a photo catalog of finished work, in Hebrew, English, Russian.
+
+## Service area
+Mainly Ashdod, Ashkelon and the surrounding area, and parts of the Center. Suitable projects elsewhere in Israel too.
+
+## Contact
+- Phone and WhatsApp: +972548099762 (054-8099762)
+- Workshop: HaNechoshet 2, Ashdod 7760702
+- Hours: Sunday-Thursday 09:00-19:00, Friday 09:00-13:00, Saturday closed
+- Contact page and quote form: https://shalito.net/en/contact/
+
+## Catalog
+- [Kitchens](https://shalito.net/en/kitchens/): 32 projects with photos (he: https://shalito.net/kitchens/, ru: https://shalito.net/ru/kitchens/)
+- [Wall closets](https://shalito.net/en/closets/): 2 projects with photos (he: https://shalito.net/closets/, ru: https://shalito.net/ru/closets/)
+- [Walk-in closets](https://shalito.net/en/walk-in-closets/): 4 projects with photos (he: https://shalito.net/walk-in-closets/, ru: https://shalito.net/ru/walk-in-closets/)
+- [Sideboards and TV units](https://shalito.net/en/sideboards/): 3 projects with photos (he: https://shalito.net/sideboards/, ru: https://shalito.net/ru/sideboards/)
+- [Bathroom vanities](https://shalito.net/en/bathroom-vanities/): 3 projects with photos (he: https://shalito.net/bathroom-vanities/, ru: https://shalito.net/ru/bathroom-vanities/)
+- [Offices and studies](https://shalito.net/en/offices/): 1 project with photos (he: https://shalito.net/offices/, ru: https://shalito.net/ru/offices/)
+
+## Pages
+- Home: [he](https://shalito.net/) · [en](https://shalito.net/en/) · [ru](https://shalito.net/ru/)
+- About: [he](https://shalito.net/about/) · [en](https://shalito.net/en/about/) · [ru](https://shalito.net/ru/about/)
+- Contact: [he](https://shalito.net/contact/) · [en](https://shalito.net/en/contact/) · [ru](https://shalito.net/ru/contact/)
+- Process: [he](https://shalito.net/process/) · [en](https://shalito.net/en/process/) · [ru](https://shalito.net/ru/process/)
+
+## Optional
+- Sitemap: https://shalito.net/sitemap.xml
